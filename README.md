@@ -17,30 +17,30 @@ I like systems that make sense even when they're complicated, and I care about h
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/DunderGG/ProjectVestige"><img src="assets/vestige.jpg" alt="Project Vestige: cozy farming after the end of the world" width="100%"></a>
+      <a href="https://github.com/DunderGG/ProjectVestige" target="_blank" rel="noopener noreferrer"><img src="assets/vestige.jpg" alt="Project Vestige: cozy farming after the end of the world" width="100%"></a>
       <p>A 3D farming and life-sim game in a retro-futuristic world where humans have almost vanished and robots carry on with their jobs. Open source and designed to be moddable.</p>
       <p><code>C++</code> <code>Unreal Engine 5</code> <code>Blender</code></p>
       <p>Early prototype, shown with concept art. <a href="https://dunder.gg/vestige/">Follow the devlog</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/DunderGG/gitgo"><img src="assets/gitgo.jpg" alt="GitGo: fix your Git history before anyone sees it" width="100%"></a>
+      <a href="https://github.com/DunderGG/gitgo" target="_blank" rel="noopener noreferrer"><img src="assets/gitgo.jpg" alt="GitGo: fix your Git history before anyone sees it" width="100%"></a>
       <p>A desktop app for correcting commit messages, timestamps and authors, with a preview of every change. It only edits commits you haven't pushed, so shared history stays safe.</p>
       <p><code>Go</code> <code>Wails</code> <code>React</code> <code>TypeScript</code></p>
-      <p><a href="https://github.com/DunderGG/gitgo/releases">Download for Windows, macOS and Linux</a></p>
+      <p><a href="https://github.com/DunderGG/gitgo/releases" target="_blank" rel="noopener noreferrer">Download for Windows, macOS and Linux</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/DunderGG/govid"><img src="assets/govid.jpg" alt="GoVid: paste a link, get the video" width="100%"></a>
+      <a href="https://github.com/DunderGG/govid" target="_blank" rel="noopener noreferrer"><img src="assets/govid.jpg" alt="GoVid: paste a link, get the video" width="100%"></a>
       <p>A fast desktop app that puts yt-dlp behind a native window. It handles batches, playlists and live streams, with optional FFmpeg post-processing.</p>
       <p><code>Go</code> <code>Fyne</code> <code>FFmpeg</code></p>
-      <p><a href="https://github.com/DunderGG/govid/releases/latest">Download for Windows</a>, or build from source on Linux</p>
+      <p><a href="https://github.com/DunderGG/govid/releases/latest" target="_blank" rel="noopener noreferrer">Download for Windows</a>, or build from source on Linux</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/DunderGG/thriveling"><img src="assets/thriveling.jpg" alt="Thriveling: a tiny pet that thrives when you do" width="100%"></a>
+      <a href="https://github.com/DunderGG/thriveling" target="_blank" rel="noopener noreferrer"><img src="assets/thriveling.jpg" alt="Thriveling: a tiny pet that thrives when you do" width="100%"></a>
       <p>A virtual pet for Wear OS watches. Its needs mirror your own: walk, drink water, eat well and sleep, and it grows and evolves. Your health data never leaves the watch.</p>
       <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Wear OS</code></p>
-      <p>Early development, <a href="https://github.com/DunderGG/thriveling#-getting-started">build it from source</a></p>
+      <p>Early development, <a href="https://github.com/DunderGG/thriveling#-getting-started" target="_blank" rel="noopener noreferrer">build it from source</a></p>
     </td>
   </tr>
 </table>
