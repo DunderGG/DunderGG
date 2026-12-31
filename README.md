@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://dunder.gg"><img src="assets/btn-website.svg" alt="Visit dunder.gg" height="42"></a>&nbsp;
-  <a href="https://dunder.gg/vestige/"><img src="assets/btn-devlog.svg" alt="Read the Vestige devlog" height="42"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/davidbennehag"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>
+  <a href="https://dunder.gg" target="_blank" rel="noopener noreferrer"><img src="assets/btn-website.svg" alt="Visit dunder.gg" height="42"></a>&nbsp;
+  <a href="https://dunder.gg/vestige/" target="_blank" rel="noopener noreferrer"><img src="assets/btn-devlog.svg" alt="Read the Vestige devlog" height="42"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/davidbennehag" target="_blank" rel="noopener noreferrer"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>
 </p>
 
 By day I build software for global 5G telecom networks. By night I build whatever has caught my curiosity, which right now means desktop tools in Go and a game in Unreal Engine.
